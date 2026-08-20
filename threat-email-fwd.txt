@@ -1,0 +1,432 @@
+Delivered-To: todb@clairereynoldsforcongress.org
+Received: by 2002:a0c:c682:0:b0:907:e594:b81d with SMTP id d2csp1537777qvj; Thu, 20 Aug 2026 05:33:37 -0700 (PDT)
+X-Received: by 2002:a17:907:d30c:b0:c16:13e7:fd63 with SMTP id a640c23a62f3a-c23e871f04amr966528766b.0.1787229216994; Thu, 20 Aug 2026 05:33:36 -0700 (PDT)
+ARC-Seal: i=2; a=rsa-sha256; t=1787229216; cv=pass; d=google.com; s=arc-20260327; b=StYBh07ViDT3pI56V+caHMYBsUE2GpAWmfDYmeNii1qobInE0W4KjfWjMtydIqHccU UiDjvNMxwiLgZTi9DYPcaEVQzR08CXGVfmVJsarV7OJxdUoqvV9yT2zO8nMUEPs4nqYF QqM9DSSfp+GWLmQ4wlH/z+ry8TMaNK+uX1+Wolgqs/SZqDLI3zfn6lJ6sASfn550iFoZ aFpiv0n/KRE6pXA05ed0CJmJzphsngwDxyOWKDL6jYyXcMfZXfAx6uZocMogU3dy8nNg HxmBIMSUTYweoPUpsydkIk+RBsjAjJa8X2USpazDNMctTIisxADbJsSTys0KTOHelwRb T3ow==
+ARC-Message-Signature: i=2; a=rsa-sha256; c=relaxed/relaxed; d=google.com; s=arc-20260327; h=to:subject:message-id:date:from:in-reply-to:references:mime-version :dkim-signature; bh=PFP/tYnhrV0kvNbvATzYQLICMppk8FiAC0IqesMGFFE=; fh=sbsqmOY6QCTvTDzpshTODjWq428RweVJKWw6ZZQjbCQ=; b=LHeiiH9sqMNeRxzSHUALQc72gFK5VX3NqGaYyo9ukZlZzYTXT9e44hfWYY01SoLNaF c6Xh8siMv2Zq1AnU0PRvlk2LSYEGMfyoQ8+jpKDctwrFOZ7xHgIqAEWoMFXKTPzy4sUp 6oV/viMvB5bxt5e33gxBZo8qQLX+AsBjT9qbkonHjnPevXXq6HuttXIXVA3VqHE+JIXz /Rwj/5aPqDyO8lBt6XMuW+9oq97ULcZAbPoKn98igRZNgmtEF7CsZRPiuL2u/eI1Yvu4 mTi/SJjncw1px26RqNaAA1Wi3dMlOAMkcWeFPa3Ufu/HUH8yj4+TXm7NXXsku3T4S1At QhAA==; dara=google.com
+ARC-Authentication-Results: i=2; mx.google.com; dkim=pass header.i=@clairereynoldsforcongress.org header.s=ensign-harry-dkim header.b="wAVv/2mc"; arc=pass (i=1); spf=pass (google.com: domain of claire@clairereynoldsforcongress.org designates 209.85.220.41 as permitted sender) smtp.mailfrom=claire@clairereynoldsforcongress.org; dmarc=pass (p=NONE sp=NONE dis=NONE) header.from=clairereynoldsforcongress.org; dara=neutral header.i=@clairereynoldsforcongress.org
+Return-Path: <claire@clairereynoldsforcongress.org>
+Received: from mail-sor-f41.google.com (mail-sor-f41.google.com. [209.85.220.41]) by mx.google.com with SMTPS id a640c23a62f3a-c242e2661b5sor130029066b.10.2026.08.20.05.33.36 for <todb@clairereynoldsforcongress.org> (Google Transport Security); Thu, 20 Aug 2026 05:33:36 -0700 (PDT)
+Received-SPF: pass (google.com: domain of claire@clairereynoldsforcongress.org designates 209.85.220.41 as permitted sender) client-ip=209.85.220.41;
+Authentication-Results: mx.google.com; dkim=pass header.i=@clairereynoldsforcongress.org header.s=ensign-harry-dkim header.b="wAVv/2mc"; arc=pass (i=1); spf=pass (google.com: domain of claire@clairereynoldsforcongress.org designates 209.85.220.41 as permitted sender) smtp.mailfrom=claire@clairereynoldsforcongress.org; dmarc=pass (p=NONE sp=NONE dis=NONE) header.from=clairereynoldsforcongress.org; dara=neutral header.i=@clairereynoldsforcongress.org
+ARC-Seal: i=1; a=rsa-sha256; t=1787229216; cv=none; d=google.com; s=arc-20260327; b=BYSF6G/LrHVPWKfdO2AN+EwmfdJCjlxtMhZCXkuAu8+JteIQDON+KHxaxT0vOe2X3S EnQONVpzgiH5vfJYcKCJg7wk3iYAqvPPG/6AeKGDNZrIfmUnodlD6Z6iGBR7PrgjQg+i EdGkeee7/Ry3Sts3Dc/vtyGshcjoGd15UGd012oLuNG+8GaDoMLNDYc9pi/ZVvrBGhkq zz66kFVdSiRBjMsLge6okak8Vm1a32EzpnuBZYW41VOKy9F6HuGig7mGVso1XFwXNmpu /MbczjkesnfBCHD5Mpk2bz757yzQ6wLFJHe1nEu0gikbsp3oxKODpTG/Lxa6K311BxU4 OT2Q==
+ARC-Message-Signature: i=1; a=rsa-sha256; c=relaxed/relaxed; d=google.com; s=arc-20260327; h=to:subject:message-id:date:from:in-reply-to:references:mime-version :dkim-signature; bh=PFP/tYnhrV0kvNbvATzYQLICMppk8FiAC0IqesMGFFE=; fh=sbsqmOY6QCTvTDzpshTODjWq428RweVJKWw6ZZQjbCQ=; b=scEVeLVj6e29TnYsgOpsLiGPH2pqULyUD3ciH69TdKqZLGq683gYm4+3yk6VbfBd91 XpM2CNvq2iF9Qzw/seo9a4IVC9io2yJJlBbgvUopEVmrJd+PiovZgHzqHX6ICYqdxywg ghY6C8aC6OBBd7f7mQBOg+k/HkhHz1Y/mu21lyv7QDlcPzCZHV6b9K8c6ONonRMbsZbl bWAybIpObiENEpsmB7NRGSGHGFgYUe7+cUi7JuLq835VfZ/EhqJzPrQ1seKSl50hWh0G tJOxslbRT2KeCHVFuCkuPB6lIjpVBHZwsM4tA2hyZ7HmxYrAGzjMZRwt5PZb2sADM5WU 2M3A==; darn=clairereynoldsforcongress.org
+ARC-Authentication-Results: i=1; mx.google.com; arc=none
+DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed; d=clairereynoldsforcongress.org; s=ensign-harry-dkim; t=1787229216; x=1787834016; darn=clairereynoldsforcongress.org; h=content-type:to:subject:message-id:date:from:in-reply-to:references :mime-version:from:to:cc:subject:date:message-id:reply-to :content-type; bh=PFP/tYnhrV0kvNbvATzYQLICMppk8FiAC0IqesMGFFE=; b=wAVv/2mcvPSj4ouzWKYjDZN/hvRNWGPSYZwU+nGduYlvEr1vH78M8RrygGLDnvfQf8 P7nXSfvQsd7ieVeE7IVjHWdstbb/RUUtW1uCmcmD3no8ONSWzVsI2hBj7qR50e0TLNBd iexJ3dwJXomImvKwqNCK6hPjMePr7PpZoNc6jz2PHI9kb8LA6LJ/8ODTKx6MQtKsh+OF WmTjjylSr9oKokdpXnsxoGEAsW4rr0iRwnNK1HasBCDWPlPOT4PjNM3mS1LfIQr/2Y5/ dbaOqGNj1XIHIMkiWTBH/AJPEMN8ZjAtnRr/pAzyozO+yq26PB8U2PkhESf+0WpPa4jq gkHw==
+X-Google-DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed; d=1e100.net; s=20251104; t=1787229216; x=1787834016; h=content-type:to:subject:message-id:date:from:in-reply-to:references :mime-version:x-gm-gg:x-gm-message-state:from:to:cc:subject:date :message-id:reply-to:content-type; bh=PFP/tYnhrV0kvNbvATzYQLICMppk8FiAC0IqesMGFFE=; b=GDi/8EaYkVmxvYMcsmYRHa8896YDUk91apW58qL5GTCUYId0khnu4IfD8QwdmCFeQv fcgch+p87O9OfbAwCpOv74DwtYIpob2EQvKhgOjCC2uDc2mP1Hpl8BM0rlw5rtg5K7IV 8pmeoU1SJD4POeY7OtkFFfd8RPIRzEnZlibgdkuNWFslw1PJ4/2BEwJMF+LRfRg1oWBP KFQ1ic+5gXUq9W4qifs+8W/OIBtROx2JdP35LOhzBp2WraGqI+2NdkwrVjIyM0TU0Wgr B79HTr2dm3CYmRySNJ2zrCpVpoEAG3wlaiw9AhlREL87n/z/yVInnLL7/tGQz9Y39sLA fq5w==
+X-Gm-Message-State: AOJu0YyprCn3QzYFIZHF19J2r/nNFMNXH2TjvTy2QGBF0bKyNh86axW0 i95UM2HcYN+HUWBXjMNZVW60ugOUjWF/4HUGYk3YREKfwwQ1uWvak2AR0dsUgAsIGGnvYYYQ5gb cbU0KVWONo71UryOWQ17SXfFEE17fs/yqomb3E2g9DsGLkTXPBztabNpIKAA=
+X-Gm-Gg: AR+sD10VdLJ48jwCAkOQrKLIQVvDN42TtrJu8Cau9Q+eSlQWbxBF2SqqpkEm6ViMCN1 83U4iKPb9tquyvwcaz1ZfrMPwmtvZVtjrjvNfuH7W+dr8ue91YRCbpnZPHAAfHqk3RhYKwS50j4 5t5NSF40+/uIOXkLBxrz0KXVqhS1tEaIopvMHoQbJCbdB69m+z0FzKXeVZoXKbivpS3e8l/PI0z b3egoFtmA/JX2QIGYDjKoamyEfaKjNb3vls75EqeFMVnmeJhO1qSjQ7sD24Fw2YE1Swj07jiEmM vHulMo8Rn8f6eFVynmmTTXY4Pvz0M2P3+ydLrRrSuSCkIo+lWCDreyftIQM+LYgUR9p7cO+d+YT y7lVf8UuUWsxrbIhcXRvm/jvVt6sIGdkkOlRe
+X-Received: by 2002:a17:906:7948:b0:c1f:9cdb:9965 with SMTP id a640c23a62f3a-c242195eea6mr958917866b.2.1787229216156; Thu, 20 Aug 2026 05:33:36 -0700 (PDT)
+MIME-Version: 1.0
+References: <010001a01f16a9bf-d1e4af82-7243-41d6-bb03-c6d94d932b1e-000000@email.amazonses.com>
+In-Reply-To: <010001a01f16a9bf-d1e4af82-7243-41d6-bb03-c6d94d932b1e-000000@email.amazonses.com>
+From: Claire Reynolds <claire@clairereynoldsforcongress.org>
+Date: Thu, 20 Aug 2026 07:33:25 -0500
+X-Gm-Features: AcwNN1U-2alXrSkSi-tP-hHd2dIr1NP4yi-JEQCFL5K2gnaDM4kNAUl8t8nBGoE
+Message-ID: <CAF1kzowxOkWBgYcxoQ77+gHCbEy0vhS4UKrxMR90jVJs1tYdCA@mail.gmail.com>
+Subject: Fwd: Daily Opt-Out Requests from DoNotContact.net (August 20, 2026)
+To: Tod Beardsley <todb@clairereynoldsforcongress.org>
+Content-Type: multipart/alternative; boundary="0000000000008fbe5a065979ba85"
+
+--0000000000008fbe5a065979ba85
+Content-Type: text/plain; charset="UTF-8"
+Content-Transfer-Encoding: quoted-printable
+
+Is this phishing
+
+
+Claire Reynolds
+Democrat for U.S. Congress, TX11
+(512) 666-0424
+clairereynoldsforcongress.org
+
+---------- Forwarded message ---------
+From: DoNotContact.net <optout@donotcontact.net>
+Date: Thu, Aug 20, 2026 at 7:12=E2=80=AFAM
+Subject: Daily Opt-Out Requests from DoNotContact.net (August 20, 2026)
+To: <claire@clairereynoldsforcongress.org>
+
+
+DoNotContact.net
+
+Stop Political Spam Texts & Emails
+Daily Opt-Out Requests
+
+August 20, 2026
+
+To: *CLAIRE REYNOLDS FOR CONGRESS*
+
+Users have submitted legally valid opt-out requests between *August 19,
+2026, 08:00 AM EDT* and *August 20, 2026, 08:00 AM EDT*.
+Download Suppression List =E2=86=92
+<https://links.donotcontact.net/c/eyJ0IjoiY2xpY2siLCJzIjoiY2FtcGFpZ25fb3B0b=
+3V0X0MwMDkyOTcxMV9hMTNkNWFjZSIsInIiOiJDMDA5Mjk3MTEiLCJlIjoiY2FtcGFpZ25fb3B0=
+b3V0IiwidSI6Ijc2MWEzZWIwZmZmMCIsInVybCI6Imh0dHBzOi8vN2k3aDZlamg1YnhzbWQzc3Z=
+3ZXdtN3N5Z3Uwb2x4bnAubGFtYmRhLXVybC51cy1lYXN0LTEub24uYXdzP2s9WkdGcGJIa3RiM0=
+IwYjNWMGN5OHlNREkyTURneU1DOXZjSFJ2ZFhSZk1qQXlOakE0TWpCZlF6QXdPVEk1TnpFeExtT=
+npkZyZlPTE3ODc3NDYzNzQmcz00YjU5MjMyOTA4NmZhMjUxMDVmNjBjNzgwN2QxMTcxZjIzYWJh=
+OTk1NzRkYjgxNDMxM2FjYzYyMTlkN2JhYWQ2IiwidHMiOjE3ODcyMjc5NzR9kSIUxxlLdmihO_w=
+-ynB3vQZpEIAOr2WEC6tk_ic_Vro>
+
+Secure CSV download (expires in 10 days)
+What You Need to Do
+
+   1. Add these opt-out requests to your suppression list within *10
+   business days*
+   2. Do not send further emails or texts to these individuals
+   3. Download the CSV file above to get the specific user identifiers
+
+Implementation Options
+=F0=9F=9A=80 Recommended: API Integration
+
+Automate suppression list management with our real-time API. Check opt-outs
+before sending, validate entire lists instantly, and eliminate manual CSV
+processing.
+
+View API Documentation =E2=86=92
+<https://links.donotcontact.net/c/eyJ0IjoiY2xpY2siLCJzIjoiY2FtcGFpZ25fb3B0b=
+3V0X0MwMDkyOTcxMV9hMTNkNWFjZSIsInIiOiJDMDA5Mjk3MTEiLCJlIjoiY2FtcGFpZ25fb3B0=
+b3V0IiwidSI6IjA0YjExOWJhNDUwNSIsInVybCI6Imh0dHBzOi8vZG9ub3Rjb250YWN0Lm5ldC9=
+hcGktZG9jcyIsInRzIjoxNzg3MjI3OTc0fcfTSYiJ7q4q0CR1vNAm3EubX0cS5JXoT78c2OKBXu=
+nZ>
+=F0=9F=93=8B Manual CSV Processing
+
+Normalize your data (emails: lowercase, trim whitespace; phone: digits
+only), apply SHA-256 hashing (see guide
+<https://links.donotcontact.net/c/eyJ0IjoiY2xpY2siLCJzIjoiY2FtcGFpZ25fb3B0b=
+3V0X0MwMDkyOTcxMV9hMTNkNWFjZSIsInIiOiJDMDA5Mjk3MTEiLCJlIjoiY2FtcGFpZ25fb3B0=
+b3V0IiwidSI6ImRiNjJmZmZmZDU2ZCIsInVybCI6Imh0dHBzOi8vZG9ub3Rjb250YWN0Lm5ldC9=
+oYXNoaW5nLWd1aWRlIiwidHMiOjE3ODcyMjc5NzR9rom2WneX646Z4ZzjgBwzRZlHzfxFjMdnN4=
+XzOA3Q-gM>),
+and remove matching hashes from your contact lists.
+
+*CSV Format:* email_hash,phone_hash,opt_out_id,submission_date
+=E2=9A=96=EF=B8=8F Legal Compliance
+
+Under federal law (CAN-SPAM Act and TCPA), you are legally required to
+honor these requests within *10 business days*.
+
+Non-compliance can result in penalties up to *$50,120 per email* and *$1,50=
+0
+per text message*.
+
+*Need help?* Contact us at optout@donotcontact.net or visit our compliance
+portal
+<https://links.donotcontact.net/c/eyJ0IjoiY2xpY2siLCJzIjoiY2FtcGFpZ25fb3B0b=
+3V0X0MwMDkyOTcxMV9hMTNkNWFjZSIsInIiOiJDMDA5Mjk3MTEiLCJlIjoiY2FtcGFpZ25fb3B0=
+b3V0IiwidSI6ImQxNmIwNmYxZDlhOCIsInVybCI6Imh0dHBzOi8vZG9ub3Rjb250YWN0Lm5ldC9=
+jYW1wYWlnbnMvY29tcGxpYW5jZSIsInRzIjoxNzg3MjI3OTc0fdTPrqjO9OPkBepztlNJFJ5OSK=
+m2q4y-1BkXAIRVqm0_>.
+
+
+DoNotContact.net
+
+Non-partisan political communication management
+
+Beag, Inc.
+
+PO Box 5, Millersville, MD 21108
+
+*Legal Disclaimer:* This communication is provided for compliance purposes
+only and does not constitute legal advice. Consult with qualified legal
+counsel for specific legal questions. DoNotContact.net is a private service
+not affiliated with the U.S. government. Federal penalty amounts are
+maximums and may vary by case.
+
+=C2=A9 2026 Beag, Inc. All rights reserved. =E2=80=A2 Privacy Policy
+<https://donotcontact.net/privacy> =E2=80=A2 Terms of Service
+<https://links.donotcontact.net/c/eyJ0IjoiY2xpY2siLCJzIjoiY2FtcGFpZ25fb3B0b=
+3V0X0MwMDkyOTcxMV9hMTNkNWFjZSIsInIiOiJDMDA5Mjk3MTEiLCJlIjoiY2FtcGFpZ25fb3B0=
+b3V0IiwidSI6IjJjNmY2MTdkMjY5MiIsInVybCI6Imh0dHBzOi8vZG9ub3Rjb250YWN0Lm5ldC9=
+0ZXJtcyIsInRzIjoxNzg3MjI3OTc0fW2hHhxadA0zmAluRGu4oGj-iHLKtjoOCMIz-WdRtAoY>
+=E2=80=A2 Legal Rights
+<https://links.donotcontact.net/c/eyJ0IjoiY2xpY2siLCJzIjoiY2FtcGFpZ25fb3B0b=
+3V0X0MwMDkyOTcxMV9hMTNkNWFjZSIsInIiOiJDMDA5Mjk3MTEiLCJlIjoiY2FtcGFpZ25fb3B0=
+b3V0IiwidSI6ImNmYjVlMTVhYmY0YSIsInVybCI6Imh0dHBzOi8vZG9ub3Rjb250YWN0Lm5ldC9=
+sZWdhbCIsInRzIjoxNzg3MjI3OTc0fdipT0eEaTXuxXh1nIsLU3ujAF8DtpEf3gCdkhebAfvO>
+
+Unsubscribe <https://donotcontact.net/unsubscribe> | Contact Support
+<optout@donotcontact.net>
+
+Unsubscribing may cause you to miss legally required opt-out notifications.
+
+--0000000000008fbe5a065979ba85
+Content-Type: text/html; charset="UTF-8"
+Content-Transfer-Encoding: quoted-printable
+
+<div dir=3D"auto">Is this phishing</div><div><br clear=3D"all"><br clear=3D=
+"all"><div><div dir=3D"ltr" class=3D"gmail_signature" data-smartmail=3D"gma=
+il_signature"><div dir=3D"ltr">Claire Reynolds<br>Democrat for U.S. Congres=
+s, TX11<br>(512) 666-0424<br><a href=3D"http://clairereynoldsforcongress.or=
+g" target=3D"_blank">clairereynoldsforcongress.org</a></div></div></div></d=
+iv><div><br><div class=3D"gmail_quote gmail_quote_container"><div dir=3D"lt=
+r" class=3D"gmail_attr">---------- Forwarded message ---------<br>From: <st=
+rong class=3D"gmail_sendername" dir=3D"auto">DoNotContact.net</strong> <spa=
+n dir=3D"auto">&lt;<a href=3D"mailto:optout@donotcontact.net">optout@donotc=
+ontact.net</a>&gt;</span><br>Date: Thu, Aug 20, 2026 at 7:12=E2=80=AFAM<br>=
+Subject: Daily Opt-Out Requests from DoNotContact.net (August 20, 2026)<br>=
+To:  &lt;<a href=3D"mailto:claire@clairereynoldsforcongress.org">claire@cla=
+irereynoldsforcongress.org</a>&gt;<br></div><br><br>
+    <u></u>
+   =20
+   =20
+       =20
+       =20
+       =20
+   =20
+    <div style=3D"margin:0;padding:0;font-family:-apple-system,BlinkMacSyst=
+emFont,&#39;Segoe UI&#39;,Roboto,&#39;Helvetica Neue&#39;,Arial,sans-serif;=
+background-color:#f8fafc;line-height:1.6;color:#374151">
+        <table role=3D"presentation" style=3D"width:100%;border-collapse:co=
+llapse;background-color:#f8fafc;padding:24px 0">
+            <tbody><tr>
+                <td align=3D"center" style=3D"padding:0">
+                    <table role=3D"presentation" style=3D"width:100%;max-wi=
+dth:600px;margin:0 auto;background-color:#ffffff;border-radius:8px;overflow=
+:hidden">
+                        <tbody><tr>
+                            <td style=3D"padding:0">
+                               =20
+    <div style=3D"background-color:#1e3a8a;padding:40px 20px;text-align:cen=
+ter;border-radius:8px 8px 0 0">
+        <div style=3D"max-width:600px;margin:0 auto">
+            <h1 style=3D"color:#ffffff;margin:0;font-size:28px;font-weight:=
+700;letter-spacing:-0.5px;line-height:1.2">DoNotContact.net</h1>
+            <p style=3D"color:#ffffff;margin:12px 0 0 0;font-size:15px;font=
+-weight:400;opacity:0.95">Stop Political Spam Texts &amp; Emails</p>
+        </div>
+    </div>
+   =20
+                            </td>
+                        </tr>
+                        <tr>
+                            <td style=3D"padding:40px 32px">
+                                <div style=3D"max-width:536px;margin:0 auto=
+">
+                                   =20
+        <div style=3D"color:#374151;text-align:center">
+            <h1 style=3D"color:#1e3a8a;margin:0 0 8px 0;font-size:32px;font=
+-weight:700;line-height:1.2">Daily Opt-Out Requests</h1>
+            <p style=3D"margin:0 0 40px 0;font-size:16px;color:#6b7280">Aug=
+ust 20, 2026</p>
+           =20
+            <div style=3D"text-align:left;max-width:480px;margin:0 auto 40p=
+x auto">
+                <p style=3D"margin:0 0 16px 0;font-size:16px;color:#374151;=
+font-weight:600">
+                    To: <strong style=3D"color:#1e3a8a">CLAIRE REYNOLDS FOR=
+ CONGRESS</strong>
+                </p>
+                <p style=3D"margin:0;font-size:15px;color:#6b7280;line-heig=
+ht:1.6">
+                    Users have submitted legally valid opt-out requests bet=
+ween <strong>August 19, 2026, 08:00 AM EDT</strong> and <strong>August 20, =
+2026, 08:00 AM EDT</strong>.
+                </p>
+            </div>
+           =20
+            <div style=3D"margin:40px 0;text-align:center">
+                <a href=3D"https://links.donotcontact.net/c/eyJ0IjoiY2xpY2s=
+iLCJzIjoiY2FtcGFpZ25fb3B0b3V0X0MwMDkyOTcxMV9hMTNkNWFjZSIsInIiOiJDMDA5Mjk3MT=
+EiLCJlIjoiY2FtcGFpZ25fb3B0b3V0IiwidSI6Ijc2MWEzZWIwZmZmMCIsInVybCI6Imh0dHBzO=
+i8vN2k3aDZlamg1YnhzbWQzc3Z3ZXdtN3N5Z3Uwb2x4bnAubGFtYmRhLXVybC51cy1lYXN0LTEu=
+b24uYXdzP2s9WkdGcGJIa3RiM0IwYjNWMGN5OHlNREkyTURneU1DOXZjSFJ2ZFhSZk1qQXlOakE=
+0TWpCZlF6QXdPVEk1TnpFeExtTnpkZyZlPTE3ODc3NDYzNzQmcz00YjU5MjMyOTA4NmZhMjUxMD=
+VmNjBjNzgwN2QxMTcxZjIzYWJhOTk1NzRkYjgxNDMxM2FjYzYyMTlkN2JhYWQ2IiwidHMiOjE3O=
+DcyMjc5NzR9kSIUxxlLdmihO_w-ynB3vQZpEIAOr2WEC6tk_ic_Vro" style=3D"background=
+-color:#1e3a8a;color:#ffffff;padding:16px 32px;text-decoration:none;border-=
+radius:8px;font-weight:600;font-size:16px;display:inline-block" target=3D"_=
+blank">
+                    Download Suppression List =E2=86=92
+                </a>
+                <p style=3D"margin:12px 0 0 0;font-size:13px;color:#9ca3af"=
+>Secure CSV download (expires in 10 days)</p>
+            </div>
+           =20
+            <div style=3D"margin:40px 0 0 0;padding-top:32px;border-top:1px=
+ solid #e5e7eb">
+                <div style=3D"text-align:left;max-width:480px;margin:0 auto=
+">
+                    <h2 style=3D"margin:0 0 16px 0;font-size:20px;font-weig=
+ht:700;color:#374151">What You Need to Do</h2>
+                    <ol style=3D"margin:0 0 32px 0;padding-left:24px;font-s=
+ize:15px;color:#374151;line-height:1.8">
+                        <li style=3D"margin:12px 0">Add these opt-out reque=
+sts to your suppression list within <strong>10 business days</strong></li>
+                        <li style=3D"margin:12px 0">Do not send further ema=
+ils or texts to these individuals</li>
+                        <li style=3D"margin:12px 0">Download the CSV file a=
+bove to get the specific user identifiers</li>
+                    </ol>
+                   =20
+                    <h2 style=3D"margin:32px 0 16px 0;font-size:20px;font-w=
+eight:700;color:#374151">Implementation Options</h2>
+                    <div style=3D"margin-bottom:24px">
+                        <h3 style=3D"margin:0 0 8px 0;font-size:16px;font-w=
+eight:600;color:#22c55e">=F0=9F=9A=80 Recommended: API Integration</h3>
+                        <p style=3D"margin:0 0 12px 0;font-size:14px;color:=
+#6b7280;line-height:1.6">
+                            Automate suppression list management with our r=
+eal-time API. Check opt-outs before sending, validate entire lists instantl=
+y, and eliminate manual CSV processing.
+                        </p>
+                        <p style=3D"margin:0"><a href=3D"https://links.dono=
+tcontact.net/c/eyJ0IjoiY2xpY2siLCJzIjoiY2FtcGFpZ25fb3B0b3V0X0MwMDkyOTcxMV9h=
+MTNkNWFjZSIsInIiOiJDMDA5Mjk3MTEiLCJlIjoiY2FtcGFpZ25fb3B0b3V0IiwidSI6IjA0YjE=
+xOWJhNDUwNSIsInVybCI6Imh0dHBzOi8vZG9ub3Rjb250YWN0Lm5ldC9hcGktZG9jcyIsInRzIj=
+oxNzg3MjI3OTc0fcfTSYiJ7q4q0CR1vNAm3EubX0cS5JXoT78c2OKBXunZ" style=3D"color:=
+#1e3a8a;font-weight:600;text-decoration:none" target=3D"_blank">View API Do=
+cumentation =E2=86=92</a></p>
+                    </div>
+                   =20
+                    <div style=3D"margin-bottom:32px">
+                        <h3 style=3D"margin:0 0 8px 0;font-size:16px;font-w=
+eight:600;color:#6b7280">=F0=9F=93=8B Manual CSV Processing</h3>
+                        <p style=3D"margin:0 0 12px 0;font-size:14px;color:=
+#6b7280;line-height:1.6">
+                            Normalize your data (emails: lowercase, trim wh=
+itespace; phone: digits only), apply SHA-256 hashing (<a href=3D"https://li=
+nks.donotcontact.net/c/eyJ0IjoiY2xpY2siLCJzIjoiY2FtcGFpZ25fb3B0b3V0X0MwMDky=
+OTcxMV9hMTNkNWFjZSIsInIiOiJDMDA5Mjk3MTEiLCJlIjoiY2FtcGFpZ25fb3B0b3V0IiwidSI=
+6ImRiNjJmZmZmZDU2ZCIsInVybCI6Imh0dHBzOi8vZG9ub3Rjb250YWN0Lm5ldC9oYXNoaW5nLW=
+d1aWRlIiwidHMiOjE3ODcyMjc5NzR9rom2WneX646Z4ZzjgBwzRZlHzfxFjMdnN4XzOA3Q-gM" =
+style=3D"color:#1e3a8a;font-weight:600;text-decoration:none" target=3D"_bla=
+nk">see guide</a>), and remove matching hashes from your contact lists.
+                        </p>
+                        <p style=3D"margin:0;font-size:12px;color:#9ca3af">=
+<strong>CSV Format:</strong> email_hash,phone_hash,opt_out_id,submission_da=
+te</p>
+                    </div>
+                   =20
+                    <div style=3D"background-color:#fef3c7;border-left:4px =
+solid #f59e0b;padding:20px;margin:32px 0;border-radius:6px">
+                        <h3 style=3D"margin:0 0 12px 0;font-size:16px;font-=
+weight:600;color:#92400e">=E2=9A=96=EF=B8=8F Legal Compliance</h3>
+                        <p style=3D"margin:0 0 12px 0;font-size:14px;color:=
+#92400e;line-height:1.6">
+                            Under federal law (CAN-SPAM Act and TCPA), you =
+are legally required to honor these requests within <strong>10 business day=
+s</strong>.
+                        </p>
+                        <p style=3D"margin:0;font-size:14px;color:#92400e;l=
+ine-height:1.6">
+                            Non-compliance can result in penalties up to <s=
+trong>$50,120 per email</strong> and <strong>$1,500 per text message</stron=
+g>.
+                        </p>
+                    </div>
+                   =20
+                    <div style=3D"margin:32px 0 0 0;padding-top:24px;border=
+-top:1px solid #e5e7eb">
+                        <p style=3D"margin:0 0 12px 0;font-size:14px;color:=
+#6b7280;line-height:1.6">
+                            <strong>Need help?</strong> Contact us at <a hr=
+ef=3D"mailto:optout@donotcontact.net" style=3D"color:#1e3a8a;font-weight:60=
+0;text-decoration:none" target=3D"_blank">optout@donotcontact.net</a> or vi=
+sit <a href=3D"https://links.donotcontact.net/c/eyJ0IjoiY2xpY2siLCJzIjoiY2F=
+tcGFpZ25fb3B0b3V0X0MwMDkyOTcxMV9hMTNkNWFjZSIsInIiOiJDMDA5Mjk3MTEiLCJlIjoiY2=
+FtcGFpZ25fb3B0b3V0IiwidSI6ImQxNmIwNmYxZDlhOCIsInVybCI6Imh0dHBzOi8vZG9ub3Rjb=
+250YWN0Lm5ldC9jYW1wYWlnbnMvY29tcGxpYW5jZSIsInRzIjoxNzg3MjI3OTc0fdTPrqjO9OPk=
+BepztlNJFJ5OSKm2q4y-1BkXAIRVqm0_" style=3D"color:#1e3a8a;font-weight:600;te=
+xt-decoration:none" target=3D"_blank">our compliance portal</a>.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+       =20
+                                </div>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td style=3D"padding:0">
+                               =20
+    <div style=3D"background-color:#ffffff;border-top:1px solid #e5e7eb;pad=
+ding:32px 20px;margin-top:40px">
+        <div style=3D"max-width:600px;margin:0 auto;text-align:center">
+            <p style=3D"margin:0 0 8px 0;font-size:16px;font-weight:700;col=
+or:#1e3a8a">DoNotContact.net</p>
+            <p style=3D"margin:0 0 24px 0;font-size:13px;color:#6b7280;line=
+-height:1.5">Non-partisan political communication management</p>
+           =20
+            <div style=3D"border-top:1px solid #e5e7eb;padding-top:20px;mar=
+gin-top:20px">
+                <p style=3D"margin:0 0 6px 0;font-size:12px;color:#374151;f=
+ont-weight:600">Beag, Inc.</p>
+                <p style=3D"margin:0 0 20px 0;font-size:12px;color:#9ca3af"=
+>PO Box 5, Millersville, MD 21108</p>
+               =20
+                <div style=3D"margin:20px 0;padding:16px;background-color:#=
+f8fafc;border-radius:6px">
+                    <p style=3D"margin:0;font-size:11px;color:#6b7280;line-=
+height:1.6">
+                        <strong style=3D"color:#374151">Legal Disclaimer:</=
+strong> This communication is provided for compliance purposes only and doe=
+s not constitute legal advice.=20
+                        Consult with qualified legal counsel for specific l=
+egal questions. DoNotContact.net is a private service=20
+                        not affiliated with the U.S. government. Federal pe=
+nalty amounts are maximums and may vary by case.
+                    </p>
+                </div>
+               =20
+                <p style=3D"margin:20px 0 0 0;font-size:11px;color:#9ca3af;=
+line-height:1.6">
+                    =C2=A9 2026 Beag, Inc. All rights reserved.
+                    <span style=3D"color:#d1d5db;margin:0 6px">=E2=80=A2</s=
+pan>
+                    <a href=3D"https://donotcontact.net/privacy" style=3D"c=
+olor:#6b7280;text-decoration:none" target=3D"_blank">Privacy Policy</a>
+                    <span style=3D"color:#d1d5db;margin:0 6px">=E2=80=A2</s=
+pan>
+                    <a href=3D"https://links.donotcontact.net/c/eyJ0IjoiY2x=
+pY2siLCJzIjoiY2FtcGFpZ25fb3B0b3V0X0MwMDkyOTcxMV9hMTNkNWFjZSIsInIiOiJDMDA5Mj=
+k3MTEiLCJlIjoiY2FtcGFpZ25fb3B0b3V0IiwidSI6IjJjNmY2MTdkMjY5MiIsInVybCI6Imh0d=
+HBzOi8vZG9ub3Rjb250YWN0Lm5ldC90ZXJtcyIsInRzIjoxNzg3MjI3OTc0fW2hHhxadA0zmAlu=
+RGu4oGj-iHLKtjoOCMIz-WdRtAoY" style=3D"color:#6b7280;text-decoration:none" =
+target=3D"_blank">Terms of Service</a>
+                    <span style=3D"color:#d1d5db;margin:0 6px">=E2=80=A2</s=
+pan>
+                    <a href=3D"https://links.donotcontact.net/c/eyJ0IjoiY2x=
+pY2siLCJzIjoiY2FtcGFpZ25fb3B0b3V0X0MwMDkyOTcxMV9hMTNkNWFjZSIsInIiOiJDMDA5Mj=
+k3MTEiLCJlIjoiY2FtcGFpZ25fb3B0b3V0IiwidSI6ImNmYjVlMTVhYmY0YSIsInVybCI6Imh0d=
+HBzOi8vZG9ub3Rjb250YWN0Lm5ldC9sZWdhbCIsInRzIjoxNzg3MjI3OTc0fdipT0eEaTXuxXh1=
+nIsLU3ujAF8DtpEf3gCdkhebAfvO" style=3D"color:#6b7280;text-decoration:none" =
+target=3D"_blank">Legal Rights</a>
+                </p>
+            </div>
+        </div>
+    </div>
+   =20
+        <div style=3D"background-color:#f8fafc;border-top:1px solid #e5e7eb=
+;padding:24px 20px;margin-top:40px">
+            <p style=3D"margin:0 0 12px 0;font-size:14px;color:#6b7280;text=
+-align:center">
+                <a href=3D"https://donotcontact.net/unsubscribe" style=3D"c=
+olor:#1e3a8a;text-decoration:none;font-weight:600" target=3D"_blank">Unsubs=
+cribe</a>=20
+                <span style=3D"color:#d1d5db;margin:0 8px">|</span>
+                <a href=3D"mailto:optout@donotcontact.net" style=3D"color:#=
+1e3a8a;text-decoration:none;font-weight:600" target=3D"_blank">Contact Supp=
+ort</a>
+            </p>
+            <p style=3D"margin:0;font-size:12px;color:#9ca3af;text-align:ce=
+nter;line-height:1.5">Unsubscribing may cause you to miss legally required =
+opt-out notifications.</p>
+        </div>
+       =20
+   =20
+                            </td>
+                        </tr>
+                    </tbody></table>
+                </td>
+            </tr>
+        </tbody></table>
+    <img src=3D"https://links.donotcontact.net/o/eyJ0Ijoib3BlbiIsInMiOiJjYW=
+1wYWlnbl9vcHRvdXRfQzAwOTI5NzExX2ExM2Q1YWNlIiwiciI6IkMwMDkyOTcxMSIsImUiOiJjY=
+W1wYWlnbl9vcHRvdXQiLCJ0cyI6MTc4NzIyNzk3NH0t26QosJT6FGNlblFnWbd5ZsA74opjOVE1=
+GSHMqAEXLw" width=3D"1" height=3D"1" alt=3D"" style=3D"display:block;width:=
+1px;height:1px;border:0"></div>
+   =20
+    </div></div>
+
+--0000000000008fbe5a065979ba85--
