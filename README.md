@@ -10,7 +10,7 @@ It goes something like this:
 [\..some links...\]
 
 > Under federal law (CAN-SPAM Act and TCPA), you are legally required to
-honor these requests within *10 business days*. Non-compliance can result in penalties up to *$50,120 per email* and *$1,500
+honor these requests within *10 business days*. Non-compliance can result in penalties up to *$50,120 per email* and *$1,500 per text message*
 
 ----
 
