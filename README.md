@@ -1,6 +1,20 @@
 # Notes
 
-The scam or op: Send email to campaigns, threatening fines unless they click a link. Classic.
+So, we get this email from `DoNotContact.net <optout@donotcontact.net>` with a subject of, `Daily Opt-Out Requests from DoNotContact.net (August 20, 2026)`.
+
+It goes something like this:
+
+> Users have submitted legally valid opt-out requests between *August 19,
+2026, 08:00 AM EDT* and *August 20, 2026, 08:00 AM EDT*.
+
+[\..some links...\]
+
+> Under federal law (CAN-SPAM Act and TCPA), you are legally required to
+honor these requests within *10 business days*. Non-compliance can result in penalties up to *$50,120 per email* and *$1,500
+
+----
+
+So scary! But it's okay, it's just a scam. The plan appears to be to send scary legalese emails to campaigns and threatening fines unless they click a link. Classic.
 
 ## The link
 
